@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>InteractiveCodeEditor.Api</name>
+    </assembly>
+    <members>
+        <member name="T:InteractiveCodeEditor.Api.Migrations.InitialCreate">
+            <inheritdoc />
+        </member>
+        <member name="M:InteractiveCodeEditor.Api.Migrations.InitialCreate.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InteractiveCodeEditor.Api.Migrations.InitialCreate.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InteractiveCodeEditor.Api.Migrations.InitialCreate.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InteractiveCodeEditor.Api.Migrations.AddChallengeTags.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:InteractiveCodeEditor.Api.Migrations.addProfileImage">
+            <inheritdoc />
+        </member>
+        <member name="M:InteractiveCodeEditor.Api.Migrations.addProfileImage.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InteractiveCodeEditor.Api.Migrations.addProfileImage.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InteractiveCodeEditor.Api.Migrations.addProfileImage.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>

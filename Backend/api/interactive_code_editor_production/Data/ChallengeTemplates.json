@@ -1,0 +1,235 @@
+{
+  "templates": {
+    "Word Ladder": {
+      "python": "def ladder_length(begin_word, end_word, word_list):\n    return 0",
+      "java": "public int ladderLength(String beginWord, String endWord, List<String> wordList) {\n    return 0;\n}",
+      "javascript": "function ladderLength(beginWord, endWord, wordList) {\n    return 0;\n}",
+      "csharp": "public int LadderLength(string beginWord, string endWord, IList<string> wordList) {\n    return 0;\n}",
+      "cpp": "int ladderLength(string beginWord, string endWord, vector<string>& wordList) {\n    return 0;\n}"
+    },
+    "Jump Game": {
+      "python": "def can_jump(nums):\n    return False",
+      "java": "public boolean canJump(int[] nums) {\n    return false;\n}",
+      "javascript": "function canJump(nums) {\n    return false;\n}",
+      "csharp": "public bool CanJump(int[] nums) {\n    return false;\n}",
+      "cpp": "bool canJump(vector<int>& nums) {\n    return false;\n}"
+    },
+    "Group Anagrams": {
+      "python": "def group_anagrams(strs):\n    return []",
+      "java": "public List<List<String>> groupAnagrams(String[] strs) {\n    return new ArrayList<>();\n}",
+      "javascript": "function groupAnagrams(strs) {\n    return [];\n}",
+      "csharp": "public IList<IList<string>> GroupAnagrams(string[] strs) {\n    return new List<IList<string>>();\n}",
+      "cpp": "vector<vector<string>> groupAnagrams(vector<string>& strs) {\n    return {};\n}"
+    },
+    "Merge Two Sorted Lists": {
+      "python": "def merge_two_lists(list1, list2):\n    return None",
+      "java": "public ListNode mergeTwoLists(ListNode list1, ListNode list2) {\n    return null;\n}",
+      "javascript": "function mergeTwoLists(list1, list2) {\n    return null;\n}",
+      "csharp": "public ListNode MergeTwoLists(ListNode list1, ListNode list2) {\n    return null;\n}",
+      "cpp": "ListNode* mergeTwoLists(ListNode* list1, ListNode* list2) {\n    return nullptr;\n}"
+    },
+    "Move Zeroes": {
+      "python": "def move_zeroes(nums):\n    pass",
+      "java": "public void moveZeroes(int[] nums) {\n    \n}",
+      "javascript": "function moveZeroes(nums) {\n    \n}",
+      "csharp": "public void MoveZeroes(int[] nums) {\n    \n}",
+      "cpp": "void moveZeroes(vector<int>& nums) {\n    \n}"
+    },
+    "Container With Most Water": {
+      "python": "def max_area(height):\n    return 0",
+      "java": "public int maxArea(int[] height) {\n    return 0;\n}",
+      "javascript": "function maxArea(height) {\n    return 0;\n}",
+      "csharp": "public int MaxArea(int[] height) {\n    return 0;\n}",
+      "cpp": "int maxArea(vector<int>& height) {\n    return 0;\n}"
+    },
+    "Remove Duplicates from Sorted Array": {
+      "python": "def remove_duplicates(nums):\n    return 0",
+      "java": "public int removeDuplicates(int[] nums) {\n    return 0;\n}",
+      "javascript": "function removeDuplicates(nums) {\n    return 0;\n}",
+      "csharp": "public int RemoveDuplicates(int[] nums) {\n    return 0;\n}",
+      "cpp": "int removeDuplicates(vector<int>& nums) {\n    return 0;\n}"
+    },
+    "FizzBuzz": {
+      "python": "def fizz_buzz(n):\n    return []",
+      "java": "public List<String> fizzBuzz(int n) {\n    return new ArrayList<>();\n}",
+      "javascript": "function fizzBuzz(n) {\n    return [];\n}",
+      "csharp": "public IList<string> FizzBuzz(int n) {\n    return new List<string>();\n}",
+      "cpp": "vector<string> fizzBuzz(int n) {\n    return {};\n}"
+    },
+    "Spiral Matrix": {
+      "python": "def spiral_order(matrix):\n    return []",
+      "java": "public List<Integer> spiralOrder(int[][] matrix) {\n    return new ArrayList<>();\n}",
+      "javascript": "function spiralOrder(matrix) {\n    return [];\n}",
+      "csharp": "public IList<int> SpiralOrder(int[][] matrix) {\n    return new List<int>();\n}",
+      "cpp": "vector<int> spiralOrder(vector<vector<int>>& matrix) {\n    return {};\n}"
+    },
+    "N-Queens": {
+      "python": "def solve_n_queens(n):\n    return []",
+      "java": "public List<List<String>> solveNQueens(int n) {\n    return new ArrayList<>();\n}",
+      "javascript": "function solveNQueens(n) {\n    return [];\n}",
+      "csharp": "public IList<IList<string>> SolveNQueens(int n) {\n    return new List<IList<string>>();\n}",
+      "cpp": "vector<vector<string>> solveNQueens(int n) {\n    return {};\n}"
+    },
+    "Longest Substring Without Repeating Characters": {
+      "python": "def length_of_longest_substring(s):\n    return 0",
+      "java": "public int lengthOfLongestSubstring(String s) {\n    return 0;\n}",
+      "javascript": "function lengthOfLongestSubstring(s) {\n    return 0;\n}",
+      "csharp": "public int LengthOfLongestSubstring(string s) {\n    return 0;\n}",
+      "cpp": "int lengthOfLongestSubstring(string s) {\n    return 0;\n}"
+    },
+    "Largest Rectangle in Histogram": {
+      "python": "def largest_rectangle_area(heights):\n    return 0",
+      "java": "public int largestRectangleArea(int[] heights) {\n    return 0;\n}",
+      "javascript": "function largestRectangleArea(heights) {\n    return 0;\n}",
+      "csharp": "public int LargestRectangleArea(int[] heights) {\n    return 0;\n}",
+      "cpp": "int largestRectangleArea(vector<int>& heights) {\n    return 0;\n}"
+    },
+    "Add Two Numbers": {
+      "python": "def add_two_numbers(l1, l2):\n    return None",
+      "java": "public ListNode addTwoNumbers(ListNode l1, ListNode l2) {\n    return null;\n}",
+      "javascript": "function addTwoNumbers(l1, l2) {\n    return null;\n}",
+      "csharp": "public ListNode AddTwoNumbers(ListNode l1, ListNode l2) {\n    return null;\n}",
+      "cpp": "ListNode* addTwoNumbers(ListNode* l1, ListNode* l2) {\n    return nullptr;\n}"
+    },
+    "Best Time to Buy and Sell Stock": {
+      "python": "def max_profit(prices):\n    return 0",
+      "java": "public int maxProfit(int[] prices) {\n    return 0;\n}",
+      "javascript": "function maxProfit(prices) {\n    return 0;\n}",
+      "csharp": "public int MaxProfit(int[] prices) {\n    return 0;\n}",
+      "cpp": "int maxProfit(vector<int>& prices) {\n    return 0;\n}"
+    },
+    "Single Number": {
+      "python": "def single_number(nums):\n    return 0",
+      "java": "public int singleNumber(int[] nums) {\n    return 0;\n}",
+      "javascript": "function singleNumber(nums) {\n    return 0;\n}",
+      "csharp": "public int SingleNumber(int[] nums) {\n    return 0;\n}",
+      "cpp": "int singleNumber(vector<int>& nums) {\n    return 0;\n}"
+    },
+    "Valid Parentheses": {
+      "python": "def is_valid(s):\n    return False",
+      "java": "public boolean isValid(String s) {\n    return false;\n}",
+      "javascript": "function isValid(s) {\n    return false;\n}",
+      "csharp": "public bool IsValid(string s) {\n    return false;\n}",
+      "cpp": "bool isValid(string s) {\n    return false;\n}"
+    },
+    "Reverse String": {
+      "python": "def reverse_string(s):\n    pass",
+      "java": "public void reverseString(char[] s) {\n    \n}",
+      "javascript": "function reverseString(s) {\n    \n}",
+      "csharp": "public void ReverseString(char[] s) {\n    \n}",
+      "cpp": "void reverseString(vector<char>& s) {\n    \n}"
+    },
+    "Palindrome Number": {
+      "python": "def is_palindrome(x):\n    return False",
+      "java": "public boolean isPalindrome(int x) {\n    return false;\n}",
+      "javascript": "function isPalindrome(x) {\n    return false;\n}",
+      "csharp": "public bool IsPalindrome(int x) {\n    return false;\n}",
+      "cpp": "bool isPalindrome(int x) {\n    return false;\n}"
+    },
+    "Rotate Image": {
+      "python": "def rotate(matrix):\n    pass",
+      "java": "public void rotate(int[][] matrix) {\n    \n}",
+      "javascript": "function rotate(matrix) {\n    \n}",
+      "csharp": "public void Rotate(int[][] matrix) {\n    \n}",
+      "cpp": "void rotate(vector<vector<int>>& matrix) {\n    \n}"
+    },
+    "Contains Duplicate": {
+      "python": "def contains_duplicate(nums):\n    return False",
+      "java": "public boolean containsDuplicate(int[] nums) {\n    return false;\n}",
+      "javascript": "function containsDuplicate(nums) {\n    return false;\n}",
+      "csharp": "public bool ContainsDuplicate(int[] nums) {\n    return false;\n}",
+      "cpp": "bool containsDuplicate(vector<int>& nums) {\n    return false;\n}"
+    },
+    "Unique Paths": {
+      "python": "def unique_paths(m, n):\n    return 0",
+      "java": "public int uniquePaths(int m, int n) {\n    return 0;\n}",
+      "javascript": "function uniquePaths(m, n) {\n    return 0;\n}",
+      "csharp": "public int UniquePaths(int m, int n) {\n    return 0;\n}",
+      "cpp": "int uniquePaths(int m, int n) {\n    return 0;\n}"
+    },
+    "Median of Two Sorted Arrays": {
+      "python": "def find_median_sorted_arrays(nums1, nums2):\n    return 0.0",
+      "java": "public double findMedianSortedArrays(int[] nums1, int[] nums2) {\n    return 0.0;\n}",
+      "javascript": "function findMedianSortedArrays(nums1, nums2) {\n    return 0.0;\n}",
+      "csharp": "public double FindMedianSortedArrays(int[] nums1, int[] nums2) {\n    return 0.0;\n}",
+      "cpp": "double findMedianSortedArrays(vector<int>& nums1, vector<int>& nums2) {\n    return 0.0;\n}"
+    },
+    "Two Sum": {
+      "python": "def two_sum(nums, target):\n    return []",
+      "java": "public int[] twoSum(int[] nums, int target) {\n    return new int[0];\n}",
+      "javascript": "function twoSum(nums, target) {\n    return [];\n}",
+      "csharp": "public int[] TwoSum(int[] nums, int target) {\n    return new int[0];\n}",
+      "cpp": "vector<int> twoSum(vector<int>& nums, int target) {\n    return {};\n}"
+    },
+    "Trapping Rain Water": {
+      "python": "def trap(height):\n    return 0",
+      "java": "public int trap(int[] height) {\n    return 0;\n}",
+      "javascript": "function trap(height) {\n    return 0;\n}",
+      "csharp": "public int Trap(int[] height) {\n    return 0;\n}",
+      "cpp": "int trap(vector<int>& height) {\n    return 0;\n}"
+    },
+    "Maximum Subarray": {
+      "python": "def max_subarray(nums):\n    return 0",
+      "java": "public int maxSubArray(int[] nums) {\n    return 0;\n}",
+      "javascript": "function maxSubArray(nums) {\n    return 0;\n}",
+      "csharp": "public int MaxSubArray(int[] nums) {\n    return 0;\n}",
+      "cpp": "int maxSubArray(vector<int>& nums) {\n    return 0;\n}"
+    },
+    "Valid Sudoku": {
+      "python": "def is_valid_sudoku(board):\n    return False",
+      "java": "public boolean isValidSudoku(char[][] board) {\n    return false;\n}",
+      "javascript": "function isValidSudoku(board) {\n    return false;\n}",
+      "csharp": "public bool IsValidSudoku(char[][] board) {\n    return false;\n}",
+      "cpp": "bool isValidSudoku(vector<vector<char>>& board) {\n    return false;\n}"
+    },
+    "Regular Expression Matching": {
+      "python": "def is_match(s, p):\n    return False",
+      "java": "public boolean isMatch(String s, String p) {\n    return false;\n}",
+      "javascript": "function isMatch(s, p) {\n    return false;\n}",
+      "csharp": "public bool IsMatch(string s, string p) {\n    return false;\n}",
+      "cpp": "bool isMatch(string s, string p) {\n    return false;\n}"
+    },
+    "Climbing Stairs": {
+      "python": "def climb_stairs(n):\n    return 0",
+      "java": "public int climbStairs(int n) {\n    return 0;\n}",
+      "javascript": "function climbStairs(n) {\n    return 0;\n}",
+      "csharp": "public int ClimbStairs(int n) {\n    return 0;\n}",
+      "cpp": "int climbStairs(int n) {\n    return 0;\n}"
+    },
+    "Merge k Sorted Lists": {
+      "python": "def merge_k_lists(lists):\n    return None",
+      "java": "public ListNode mergeKLists(ListNode[] lists) {\n    return null;\n}",
+      "javascript": "function mergeKLists(lists) {\n    return null;\n}",
+      "csharp": "public ListNode MergeKLists(ListNode[] lists) {\n    return null;\n}",
+      "cpp": "ListNode* mergeKLists(vector<ListNode*>& lists) {\n    return nullptr;\n}"
+    },
+    "Sqrt(x)": {
+      "python": "def my_sqrt(x):\n    return 0",
+      "java": "public int mySqrt(int x) {\n    return 0;\n}",
+      "javascript": "function mySqrt(x) {\n    return 0;\n}",
+      "csharp": "public int MySqrt(int x) {\n    return 0;\n}",
+      "cpp": "int mySqrt(int x) {\n    return 0;\n}"
+    },
+    "Product of Array Except Self": {
+      "python": "def product_except_self(nums):\n    return []",
+      "java": "public int[] productExceptSelf(int[] nums) {\n    return new int[0];\n}",
+      "javascript": "function productExceptSelf(nums) {\n    return [];\n}",
+      "csharp": "public int[] ProductExceptSelf(int[] nums) {\n    return new int[0];\n}",
+      "cpp": "vector<int> productExceptSelf(vector<int>& nums) {\n    return {};\n}"
+    },
+    "Minimum Window Substring": {
+      "python": "def min_window(s, t):\n    return \"\"",
+      "java": "public String minWindow(String s, String t) {\n    return \"\";\n}",
+      "javascript": "function minWindow(s, t) {\n    return \"\";\n}",
+      "csharp": "public string MinWindow(string s, string t) {\n    return \"\";\n}",
+      "cpp": "string minWindow(string s, string t) {\n    return \"\";\n}"
+    },
+    "Plus One": {
+      "python": "def plus_one(digits):\n    return []",
+      "java": "public int[] plusOne(int[] digits) {\n    return new int[0];\n}",
+      "javascript": "function plusOne(digits) {\n    return [];\n}",
+      "csharp": "public int[] PlusOne(int[] digits) {\n    return new int[0];\n}",
+      "cpp": "vector<int> plusOne(vector<int>& digits) {\n    return {};\n}"
+    }
+  }
+}
