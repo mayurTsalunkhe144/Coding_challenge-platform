@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("InteractiveCodeEditor.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+46028e31998ec536dbe679ed54af91d1bf57b318")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6c77005c445e4df951fe49bcaa68d4457af5bc81")]
 [assembly: System.Reflection.AssemblyProductAttribute("InteractiveCodeEditor.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InteractiveCodeEditor.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

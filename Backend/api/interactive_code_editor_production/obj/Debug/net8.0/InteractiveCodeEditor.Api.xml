@@ -31,5 +31,17 @@
         <member name="M:InteractiveCodeEditor.Api.Migrations.addProfileImage.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
             <inheritdoc />
         </member>
+        <member name="T:InteractiveCodeEditor.Api.Migrations.cloudCreate">
+            <inheritdoc />
+        </member>
+        <member name="M:InteractiveCodeEditor.Api.Migrations.cloudCreate.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InteractiveCodeEditor.Api.Migrations.cloudCreate.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:InteractiveCodeEditor.Api.Migrations.cloudCreate.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
     </members>
 </doc>
