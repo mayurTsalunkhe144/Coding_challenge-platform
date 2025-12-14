@@ -1,0 +1,25 @@
+# Build results
+bin/
+obj/
+out/
+
+# Rider / VS / VS Code
+.idea/
+.vscode/
+.vs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# User secrets
+appsettings.Development.json
+
+# Logs
+*.log
+
+# Docker
+**/Dockerfile.user
+
+# Node (if any frontend exists)
+node_modules/
