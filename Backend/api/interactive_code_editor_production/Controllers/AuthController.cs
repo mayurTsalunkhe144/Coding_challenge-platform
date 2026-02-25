@@ -1,10 +1,8 @@
 using InteractiveCodeEditor.Api.DTOs.Auth;
 using InteractiveCodeEditor.Api.Services;
-using InteractiveCodeEditor.Api.Repositories;
 using Microsoft.AspNetCore.Mvc;
 using System;
 using System.Threading.Tasks;
-using System.Linq;
 
 namespace InteractiveCodeEditor.Api.Controllers;
 
@@ -13,13 +11,7 @@ namespace InteractiveCodeEditor.Api.Controllers;
 public class AuthController : ControllerBase
 {
     private readonly IAuthService _auth;
-    private readonly IUserRepository _users;
-    
-    public AuthController(IAuthService auth, IUserRepository users) 
-    { 
-        _auth = auth;
-        _users = users;
-    }
+    public AuthController(IAuthService auth) { _auth = auth; }
 
     [HttpPost("register")]
     public async Task<IActionResult> Register([FromBody] RegisterDto dto)
@@ -44,12 +36,5 @@ public class AuthController : ControllerBase
             if (r == null) return Ok(new { success = false, error = "invalid refresh token" });
             return Ok(new { success = true, data = r });
         } catch (Exception ex) { return Ok(new { success = false, error = ex.Message }); }
-    }
-
-    [HttpGet("debug/users")]
-    public async Task<IActionResult> DebugUsers()
-    {
-        var allUsers = await _users.GetAllAsync();
-        return Ok(allUsers.Select(u => new { u.Id, u.Username, u.Email, u.PasswordHash }));
     }
 }

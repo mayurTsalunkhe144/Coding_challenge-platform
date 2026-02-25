@@ -1,4 +1,3 @@
-using InteractiveCodeEditor.Api.DTOs.Submission;
 using InteractiveCodeEditor.Api.Models;
 using InteractiveCodeEditor.Api.Repositories;
 using System;
@@ -39,7 +38,7 @@ namespace InteractiveCodeEditor.Api.Services
         public async Task<Submission?> GetByIdAsync(Guid id) => await _repo.GetByIdAsync(id);
         public async Task<IEnumerable<Submission>> ListByUserAsync(Guid userId) => await _repo.ListByUserAsync(userId);
         public async Task<IEnumerable<Submission>> ListByChallengeAsync(Guid challengeId) => await _repo.ListByChallengeAsync(challengeId);
-        public async Task<IEnumerable<SubmissionListDto>> ListAsync() => await _repo.ListAsync();
-        public async Task<IEnumerable<SolutionDto>> GetSolutionsAsync(Guid challengeId) => await _repo.GetSolutionsAsync(challengeId);
+        public async Task<IEnumerable<object>> ListAsync() => await _repo.ListAsync();
+        public async Task<IEnumerable<object>> GetSolutionsAsync(Guid challengeId) => await _repo.GetSolutionsAsync(challengeId);
     }
 }
